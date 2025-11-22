@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 8px;
+  border-radius: 16px;
+  background: #32f08d;
+  padding-right: 1px;
+  width: 361px;
+  height: 56px;
+
+  .onboardingScreen {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    padding-top: 1px;
+    width: 76px;
+    height: 20px;
+
+    .getStarted {
+      line-height: 20px;
+      letter-spacing: -0.15px;
+      color: #171717;
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+
+  .icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    overflow: hidden;
+  }
+}
